@@ -9,13 +9,13 @@ export type DetalheErro = {
 
 export class ErroDominio extends Error {
     readonly tipo: TipoErro;
-    readonly dealhes: DetalheErro[];
+    readonly detalhes: DetalheErro[];
 
     constructor(tipo: TipoErro, mensagem: string, detalhes: DetalheErro[] = []){
         super(mensagem);
         this.name = new.target.name;
         this.tipo = tipo;
-        this.dealhes = detalhes;
+        this.detalhes = detalhes;
     }
 }
 

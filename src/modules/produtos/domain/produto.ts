@@ -11,7 +11,7 @@ export const CATEGORIAS = [
   'acessorios',
 ] as const;
 
-export const dadosProdutosSchema = z.object({
+export const dadosProdutoSchema = z.object({
   sku: z
     .string()
     .trim()
@@ -45,7 +45,7 @@ descricao: z
     .min(0, 'estoque não pode ser negativo'),
 });
 
-export type DadosProduto = z.output<typeof dadosProdutosSchema>;
+export type DadosProduto = z.output<typeof dadosProdutoSchema>;
 
 export type Produto = DadosProduto & {
   id: number;
